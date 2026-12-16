@@ -14,7 +14,7 @@
 - 💼 **Ingeniero Frontend en [Sildra Group](https://github.com/SILDRA-GROUP)**: lidero el frontend de una plataforma ERP/contabilidad SaaS con Angular, Signals, RxJS y Nx Monorepo.
 - 🍽️ **Creé y opero un SaaS para restaurantes**, en producción con un cliente que paga suscripción.
 - 🌱 **Open source**: tengo pull requests aceptados en [**Optimus UI**](https://github.com/openng-org/optimus-ui), el fork comunitario de PrimeNG.
-- 🧠 4 años construyendo aplicaciones empresariales (desde 2023): ERP, SaaS y sistemas de gestión.
+- 🧠 Más de 3 años construyendo aplicaciones empresariales: ERP, SaaS y sistemas de gestión.
 
 ### Stack
 
