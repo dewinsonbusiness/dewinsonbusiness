@@ -14,7 +14,7 @@
 - 💼 **Ingeniero Frontend en [Sildra Group](https://github.com/SILDRA-GROUP)**: lidero el frontend de una plataforma ERP/contabilidad SaaS con Angular, Signals, RxJS y Nx Monorepo.
 - 🍽️ **Creé y opero un SaaS para restaurantes**, en producción con un cliente que paga suscripción.
 - 🌱 **Open source**: tengo pull requests aceptados en [**Optimus UI**](https://github.com/openng-org/optimus-ui), el fork comunitario de PrimeNG.
-- 🧠 Más de 3 años construyendo aplicaciones empresariales: ERP, SaaS y sistemas de gestión.
+- 🧠 4 años construyendo aplicaciones empresariales (desde 2023): ERP, SaaS y sistemas de gestión.
 
 ### Stack
 
@@ -41,10 +41,12 @@
 | **Restaurant SaaS** · 🔒 privado | SaaS multiempresa para restaurantes **en producción**: caja POS con turnos y arqueo, pantalla de cocina, menú QR, facturación con NCF e ITBIS, inventario. Aislamiento de datos por empresa en todas las consultas y 121 pruebas de integración. | Angular 21 · Node.js · Prisma · PostgreSQL |
 | [**Envia-RD**](https://github.com/dewinsonbusiness/Envia-RD) | API de courier: casilleros, tracking, cotización, facturación con NCF y aduanas. Monolito modular con DDD (7 bounded contexts) y adaptadores para DGII, DGA, Azul y CardNet. | NestJS · Prisma · PostgreSQL |
 | [**Optimus UI**](https://github.com/openng-org/optimus-ui) | Contribuidor del fork comunitario de PrimeNG (MIT, más de 700 ⭐). | Angular · TypeScript |
+| **CxC Colmado** · 🔒 privado | App full stack para llevar el fiado de un colmado: cargos, abonos, saldo por cliente y reportes de mayores deudores. Dos roles con JWT; cada cliente solo ve su propia cuenta. | Angular 20 · Express · SQLite |
 | [**angular-editor**](https://github.com/dewinsonbusiness/angular-editor) | Editor de código ultraligero para proyectos Angular, con LSP, terminal integrada y panel para `ng serve`. | Tauri · TypeScript · CodeMirror |
 | [**JSON-VIEWER**](https://github.com/dewinsonbusiness/JSON-VIEWER) | Visualiza, formatea, compara y convierte JSON, XML y CSV. | Next.js · TypeScript |
+| **Escaque 64** · 🔒 privado | Sitio web para un club de ajedrez local: torneos, eventos, noticias, sección infantil y donaciones. | Next.js 16 · React 19 · Tailwind |
 
-> ¿Quieres ver el Restaurant SaaS? Te hago una demo; escríbeme.
+> ¿Quieres ver el Restaurant SaaS o CxC Colmado? Te hago una demo; escríbeme.
 
 ### Contacto
 
